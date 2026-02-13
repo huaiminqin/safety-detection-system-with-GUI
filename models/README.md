@@ -68,7 +68,6 @@ action_model = torch.load('action_model.pth')
 print("所有模型加载成功！")
 ```
 
-## 📧 联系方式
+## 📧 ps
 
-如果模型下载链接失效或有其他问题，请联系：
-- Email: 1773242617@qq.com
+如果模型下载链接失效或有其他问题，请联系作者

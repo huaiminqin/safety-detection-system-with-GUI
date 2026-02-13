@@ -266,7 +266,7 @@ self.video_canvas = tk.Canvas(video_frame, width=1280, height=720, ...)
 | 仅动作识别 | 20-25 | ~3GB | ~1.5GB |
 | 全部开启 | 10-15 | ~4GB | ~2GB |
 
-*测试环境: RTX 3060, Intel i7-10700, 16GB RAM*
+*测试环境: RTX 4060, Intel i7-13700, 16GB RAM*
 
 ## 🤝 贡献指南
 

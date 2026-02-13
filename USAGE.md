@@ -294,7 +294,7 @@ python video_detection_gui.py
 
 如有其他问题，请联系：
 - Email: 1773242617@qq.com
-- GitHub Issues: [提交问题](https://github.com/yourusername/safety-detection-system/issues)
+- GitHub Issues: [提交问题](https://github.com/huaiminqin/safety-detection-system/issues)
 
 ---
 
